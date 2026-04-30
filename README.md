@@ -66,10 +66,3 @@ It supports multiple spectral indices commonly used for vegetation, water, moist
 | NDBI | Normalized Difference Built-up Index | Urban and built-up areas |
 
 ---
-
-## 🧪 Index Formulas
-
-### NDVI
-
-```text
-NDVI = (NIR - RED) / (NIR + RED)
